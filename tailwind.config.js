@@ -8,7 +8,6 @@ export default {
   theme: {
     extend: {},
   },
-  plugins: [ // base
-    require('daisyui'), require('flowbite/plugin')],
+  plugins: [require('daisyui'), require('flowbite/plugin')],
   
 };
