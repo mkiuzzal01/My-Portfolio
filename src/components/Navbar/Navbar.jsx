@@ -9,7 +9,7 @@ export const scrollToSection = (navId) => {
     const marginTop = 0;
     const scrollToY =
       element.getBoundingClientRect().top + window.scrollY - marginTop;
-    window.scrollTo({ top: scrollToY, behavior: "smooth" });
+    window.scrollTo({ top: scrollToY, behavior: "auto" });
   }
 };
 
@@ -18,6 +18,19 @@ const Navbar = () => {
   const [scroll, setScroll] = useState(false);
   const [isOpen, setIsOpen] = useState(false);
 
+  const determineActiveSection = () => {
+    for (let i = navId.length - 1; i >= 0; i--) {
+      const section = document.getElementById(navId[i]);
+      if (section) {
+        const rect = section.getBoundingClientRect();
+        if (rect.top <= 120 && rect.bottom >= 120) {
+          setActive(navId[i]);
+          break;
+        }
+      }
+    }
+  };
+
   useEffect(() => {
     const handleScroll = () => {
       if (window.scrollY) {
@@ -25,7 +38,7 @@ const Navbar = () => {
       } else {
         setScroll(false);
       }
-      
+      determineActiveSection();
     };
 
     window.addEventListener("scroll", handleScroll);
