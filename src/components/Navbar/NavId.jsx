@@ -1,1 +1,1 @@
-export const navId = ["Home", "About Me", "Skills"];
+export const navId = ['Home','About Me','Skills','Experience','Projects','Academic','Contact'];

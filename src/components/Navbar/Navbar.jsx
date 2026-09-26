@@ -9,7 +9,7 @@ export const scrollToSection = (navId) => {
     const marginTop = 0;
     const scrollToY =
       element.getBoundingClientRect().top + window.scrollY - marginTop;
-    window.scrollTo({ top: scrollToY, behavior: "auto" });
+    window.scrollTo({ top: scrollToY, behavior: "smooth" });
   }
 };
 
