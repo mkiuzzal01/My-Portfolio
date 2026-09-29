@@ -7,10 +7,68 @@ const Banner = () => {
   return (
     <section
       id="Home"
-      className="relative h-screen md:h-full -top-16 pt-24 flex items-center justify-center overflow-hidden bg-gray-100"
+      className="relative h-screen md:h-full -top-16 pt-20 flex items-center justify-center overflow-hidden bg-gray-100"
     >
       <div className="absolute inset-0 z-0">
-        {/* Hero background gradient */}
+        <svg
+          className="w-full h-full"
+          viewBox="0 0 800 600"
+          preserveAspectRatio="xMidYMid slice"
+          xmlns="http://www.w3.org/2000/svg"
+        >
+          <defs>
+            <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stopColor="#76D7C4">
+                <animate
+                  attributeName="stopColor"
+                  values="#ff7e5f;#feb47b;#ff7e5f"
+                  dur="10s"
+                  repeatCount="indefinite"
+                />
+              </stop>
+              <stop offset="100%" stopColor="#feb47b">
+                <animate
+                  attributeName="stopColor"
+                  values="#feb47b;#ff7e5f;#feb47b"
+                  dur="10s"
+                  repeatCount="indefinite"
+                />
+              </stop>
+            </linearGradient>
+          </defs>
+          <path fill="url(#grad1)" d="M0 0H800V600H0z" />
+          <g transform="translate(400,300)">
+            <path
+              fill="#FFFFFF55"
+              d="M120,-200C153,-160,163,-107,182,-55C201,-3,230,47,232,100C235,153,211,210,168,241C125,272,63,278,10,267C-44,256,-88,228,-113,189C-138,150,-144,100,-163,52C-182,3,-214,-42,-214,-83C-214,-123,-181,-159,-141,-192C-100,-224,-50,-253,0,-253C50,-253,100,-224,120,-200Z"
+            >
+              <animateTransform
+                attributeName="transform"
+                type="rotate"
+                from="0 0 0"
+                to="360 0 0"
+                dur="20s"
+                repeatCount="indefinite"
+              />
+              <animateTransform
+                attributeName="transform"
+                type="scale"
+                values="1;1.2;1"
+                dur="10s"
+                repeatCount="indefinite"
+                additive="sum"
+              />
+              <animateTransform
+                attributeName="transform"
+                type="translate"
+                values="0 0; 0 10; 0 -10; 0 0"
+                dur="10s"
+                repeatCount="indefinite"
+                additive="sum"
+              />
+            </path>
+          </g>
+        </svg>
       </div>
       <div className="relative rounded-lg flex flex-col md:flex-row items-center">
         {/* Left Side: Text */}
