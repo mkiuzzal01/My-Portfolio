@@ -4,7 +4,7 @@ import { FaHandPointRight } from "react-icons/fa6";
 const About_Me = () => {
   return (
     <section
-      id="About"
+      id="About Me"
       className="container lg:px-36 mx-auto my-10 px-4 md:flex md:items-center"
     >
       {/* Image Section */}
