@@ -58,6 +58,27 @@ const skills = [
     level: 80,
     tag: "Expert",
   },
+  {
+    name: "Express",
+    icon: FaServer,
+    link: "https://expressjs.com/",
+    level: 70,
+    tag: "Expert",
+  },
+  {
+    name: "Node",
+    icon: FaNodeJs,
+    link: "https://nodejs.org/",
+    level: 60,
+    tag: "Comfortable",
+  },
+  {
+    name: "MongoDB",
+    icon: FaDatabase,
+    link: "https://www.mongodb.com/",
+    level: 70,
+    tag: "Comfortable",
+  },
 ];
 
 const SkillsSection = () => {
