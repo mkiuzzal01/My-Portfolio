@@ -79,6 +79,27 @@ const skills = [
     level: 70,
     tag: "Comfortable",
   },
+  {
+    name: "JWT",
+    icon: FaLock,
+    link: "https://jwt.io/",
+    level: 70,
+    tag: "Comfortable",
+  },
+  {
+    name: "GitHub",
+    icon: FaGithub,
+    link: "https://github.com/",
+    level: 70,
+    tag: "Expert",
+  },
+  {
+    name: "Figma",
+    icon: FaFigma,
+    link: "https://figma.com/",
+    level: 70,
+    tag: "Comfortable",
+  },
 ];
 
 const SkillsSection = () => {
