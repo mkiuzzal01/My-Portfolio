@@ -14,6 +14,16 @@ const experiences = [
       "Utilized HTML, CSS, JavaScript to build responsive and user-friendly web applications",
     icon: <FaIndustry className="text-blue-600" />,
   },
+  {
+    id: 2,
+    role: "Junior Web Designer",
+    company: "Sohoj it & Freelancing care",
+    period: "1 Jan 22 - 10 Sep 22",
+    description:
+      "Applied modern front-end technologies and frameworks such as Tailwind CSS and Bootstrap to enhance the visual appeal and functionality of web pages.",
+    icon: <FaIndustry className="text-red-500" />,
+  },
+  
 ];
 
 const ExperienceSection = () => {
