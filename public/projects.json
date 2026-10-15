@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "title": "Nearby-Care",
+    "description": "Patients book appointments easily. View doctor schedules, locations, and costs. Doctors manage schedules, update in real-time. Patients provide feedback on their booking experience, enhancing transparency and interaction on the platform.",
+    "imageUrl": "https://i.ibb.co.com/NCY0MmK/screencapture-nearby-care-web-app-2024-10-02-17-39-43.png",
+    "tag": "Light & Dark Theme Available",
+    "coreFeatures": [
+      "Enabled users to view and book available appointments, and provide issue details before their visit.",
+      "Integrated secure online payments for appointments.",
+      "Developed a doctor dashboard to manage and update real-time schedules and take actions based on bookings."
+    ],
+    "technologiesUsed": [
+      "HTML5",
+      "CSS3",
+      "Tailwind",
+      "JavaScript",
+      "React.js",
+      "Express.js",
+      "Node.js",
+      "Firebase",
+      "MongoDB"
+    ],
+    "liveLink": "https://nearby-care.web.app",
+    "githubClientLink": "https://github.com/mkiuzzl01/Nearby-Care",
+    "githubServerLink": "https://github.com/mkiuzzl01/Nearby-Care-Server"
+  }
+]
