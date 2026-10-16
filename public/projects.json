@@ -53,5 +53,30 @@
     "liveLink": "https://tech-tools-f4a05.web.app",
     "githubClientLink": "https://github.com/mkiuzzl01/Tech-Tools",
     "githubServerLink": "https://github.com/mkiuzzl01/Tech-Tools-Server-site"
+  },
+  {
+    "id": 3,
+    "title": "Share With Their",
+    "description": "This platform is a cutting-edge Transaction Management System, designed to facilitate seamless and secure financial transactions similar to industry leaders like Bkash or Nagod. It enables various transactions, including user-to-user, user-to-agent, and agent-to-agent transfers.",
+    "imageUrl": "https://i.ibb.co.com/DQNM16G/Screenshot-2024-10-02-182825.png",
+    "tag": "Latest",
+    "coreFeatures": [
+      "This enables users to send money, cash in, or cash out with users and agents, providing flexible transaction options.",
+      "Offers specialized dashboards for users, agents, and administrators, ensuring a tailored experience.",
+      "Provides users full access to their transaction history, ensuring transparency and easy tracking."
+    ],
+    "technologiesUsed": [
+      "HTML5",
+      "CSS3",
+      "Tailwind",
+      "JavaScript",
+      "React.js",
+      "Express.js",
+      "Node.js",
+      "MongoDB"
+    ],
+    "liveLink": "https://sharewiththeir.web.app",
+    "githubClientLink": "https://github.com/mkiuzzl01/Share-With-Their-Client-Site",
+    "githubServerLink": "https://github.com/mkiuzzl01/Share-With-Their-Server-Site"
   }
 ]
