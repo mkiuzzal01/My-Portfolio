@@ -19,7 +19,9 @@ const Modal = ({ isOpen, setIsOpen, projectInfo }) => {
 
   const handleClose = () => {
     setShowModal(false);
-    setIsOpen(false);
+    setTimeout(() => {
+      setIsOpen(false);
+    }, 300);
   };
 
   return (
