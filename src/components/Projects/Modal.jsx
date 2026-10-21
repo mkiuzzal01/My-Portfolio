@@ -19,9 +19,7 @@ const Modal = ({ isOpen, setIsOpen, projectInfo }) => {
 
   const handleClose = () => {
     setShowModal(false);
-    setTimeout(() => {
-      setIsOpen(false);
-    }, 300);
+    setIsOpen(false);
   };
 
   return (
@@ -29,7 +27,7 @@ const Modal = ({ isOpen, setIsOpen, projectInfo }) => {
       {isOpen && (
         <div className="fixed inset-0 z-50 flex items-center justify-center px-4 sm:px-6">
           <div
-            className="fixed inset-0 bg-black bg-opacity-50 "
+            className="fixed inset-0 bg-black bg-opacity-50 backdrop-blur-sm"
           ></div>
 
           <div
