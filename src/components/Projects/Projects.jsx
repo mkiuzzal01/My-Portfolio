@@ -21,13 +21,13 @@ const ProjectsSection = () => {
   }, []);
 
   useEffect(() => {
-    AOS.init({ duration: 800 });
+    AOS.init({ duration: 1200 });
   }, []);
 
   return (
     <section id="Projects" className=" bg-gray-50 relative">
       <div className="text-center pb-10 pt-24">
-        <h1 className="text-3xl font-bold mb-4" data-aos="fade-down">
+        <h1 className="text-3xl font-bold mb-4" >
           My Work & Projects
         </h1>
         <p className="px-2 md:px-14" data-aos="fade-up">
