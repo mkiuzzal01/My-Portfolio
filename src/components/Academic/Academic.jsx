@@ -16,6 +16,15 @@ const education = [
     icon: faGraduationCap,
     Link: 'https://seu.edu.bd'
   },
+  {
+    id: 2,
+    institution: 'Barisal Polytechnic Institute',
+    degree: 'Diploma in Computer Engineering',
+    year: '2018 - 2022',
+    description: 'Acquired a strong foundation in electronics, computer hardware, and software engineering. Developed practical skills through lab work, projects, and internships. Studied digital electronics, microprocessor systems, network fundamentals, and software development. Demonstrated consistent academic performance and innovation.',
+    icon: faSchool,
+    Link: 'https://barishalpoly.gov.bd'
+  },
 ];
 
 const courses = [
@@ -28,17 +37,6 @@ const courses = [
     icon: faChalkboardTeacher,
     Link:'https://www.programming-hero.com'
   },
-  {
-    id: 2,
-    course: 'Web Application Development',
-    platform: 'Bangladesh Hi-Tech Park Authority',
-    year: '2022',
-    description: 'I covered HTML and CSS for creating structured and visually appealing web pages, Bootstrap for responsive design, and basic JavaScript for interactive features. This course provided me with essential skills to build and style functional websites.',
-    icon: faChalkboard,
-    Link:'https://bhtpa.gov.bd'
-  },
- 
-  // Add more courses as needed
 ];
 
 const Academic = () => {
