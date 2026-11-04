@@ -37,6 +37,17 @@ const courses = [
     icon: faChalkboardTeacher,
     Link:'https://www.programming-hero.com'
   },
+  {
+    id: 2,
+    course: 'Web Application Development',
+    platform: 'Bangladesh Hi-Tech Park Authority',
+    year: '2022',
+    description: 'I covered HTML and CSS for creating structured and visually appealing web pages, Bootstrap for responsive design, and basic JavaScript for interactive features. This course provided me with essential skills to build and style functional websites.',
+    icon: faChalkboard,
+    Link:'https://bhtpa.gov.bd'
+  },
+ 
+  // Add more courses as needed
 ];
 
 const Academic = () => {
