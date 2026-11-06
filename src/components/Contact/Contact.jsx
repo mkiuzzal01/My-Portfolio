@@ -37,8 +37,65 @@ const Contact = () => {
     };
 
     try {
-      form.reset();
-    setLoading(false);
+      const res = await axios.post(
+        "https://api.emailjs.com/api/v1.0/email/send",
+        data,
+        {
+          headers: {
+            "Content-Type": "application/json",
+          },
+        }
+      );
+      if (res.data === "OK") {
+        setLoading(false);
+        form.reset();
+        Swal.fire({
+          position: "top",
+          icon: "success",
+          title: "Successfully sent your massage",
+          showConfirmButton: false,
+          timer: 1500,
+          showClass: {
+            popup: `
+                  animate__animated
+                  animate__fadeInUp
+                  animate__faster
+                `,
+          },
+          hideClass: {
+            popup: `
+                  animate__animated
+                  animate__fadeOutDown
+                  animate__faster
+                `,
+          },
+        });
+      }
+    } catch (error) {
+      setLoading(false);
+      return Swal.fire({
+        position: "top",
+        icon: "error",
+        title: "Failed to send message",
+        showConfirmButton: false,
+        timer: 1500,
+        showClass: {
+          popup: `
+                animate__animated
+                animate__fadeInUp
+                animate__faster
+              `,
+        },
+        hideClass: {
+          popup: `
+                animate__animated
+                animate__fadeOutDown
+                animate__faster
+              `,
+        },
+      });
+      // console.log(error.response ? error.response.data : error.message);
+    }
   };
 
   return (
