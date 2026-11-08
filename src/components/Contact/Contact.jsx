@@ -76,7 +76,7 @@ const Contact = () => {
       return Swal.fire({
         position: "top",
         icon: "error",
-        title: "Failed to send message",
+        title: "Something Wrong! Please Try Again",
         showConfirmButton: false,
         timer: 1500,
         showClass: {
