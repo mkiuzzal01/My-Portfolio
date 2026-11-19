@@ -22,7 +22,7 @@ const Footer = () => {
           >
             <FontAwesomeIcon
               icon={faFacebook}
-              className="text-2xl "
+              className="text-2xl hover:text-blue-600"
             />
           </a>
           <a
