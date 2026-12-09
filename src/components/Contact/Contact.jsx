@@ -100,7 +100,7 @@ const Contact = () => {
 
   return (
     <section id="Contact">
-      <div className="text-center pb-10 pt-24 animate__animated animate__fadeInDown">
+      <div className="text-center pb-8 pt-20 animate__animated animate__fadeInDown">
         <h1 className="text-3xl font-bold mb-4">Get In Touch!</h1>
         <p>
           I'm eager to connect with you! Whether you have a project in mind, a
