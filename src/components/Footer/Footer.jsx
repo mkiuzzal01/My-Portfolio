@@ -8,7 +8,7 @@ import {
 
 const Footer = () => {
   return (
-    <footer className="footer footer-center bg-base-200 text-base-content rounded p-10">
+    <footer className="footer footer-center bg-base-200 text-base-content rounded p-8">
       <nav className="grid grid-flow-col gap-4">
         <p> I'm passionate about creating seamless user experiences and learning modern web technologies. <br /> I aim to become a top full-stack developer and build impactful web solutions.</p>
       </nav>
