@@ -1,3 +1,7 @@
-# MD Khairul Islam - Portfolio
+# Portfolio - MD Khairul Islam
 
-Personal developer portfolio built with React, Vite, and Tailwind CSS.
+Built with React, Vite, Tailwind CSS, DaisyUI, and EmailJS.
+
+## Features
+- Responsive navigation and smooth scrolling
+- Interactive skills, projects modal, and contact form
